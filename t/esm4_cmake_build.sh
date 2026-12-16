@@ -19,7 +19,7 @@ if [[ ! -d "$srcdir" ]]; then
   git clone https://github.com/NOAA-GFDL/FMS.git FMS
   git -C FMS checkout 342afcc5080423ced4a7d9f255df12ce37386af5
 
-  git clone -b esm4-cmake https://github.com/NOAA-GFDL/FMScoupler.git FMScoupler
+  ln -s ${SCRIPT_DIR}/.. FMScoupler
 
   git clone https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere.git GFDL_atmos_cubed_sphere
   git -C GFDL_atmos_cubed_sphere checkout 4bd9f120332d719e143298ca22776e3b6245637d
