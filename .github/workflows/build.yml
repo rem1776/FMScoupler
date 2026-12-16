@@ -21,7 +21,9 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
       - name: Install dependencies
-        run: sudo apt-get install -y mpich libmpich-dev libnetcdf-dev libnetcdff-dev netcdf-bin libyaml-0-2 libyaml-dev cmake gfortran curl
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y mpich libmpich-dev libnetcdf-dev libnetcdff-dev netcdf-bin libyaml-0-2 libyaml-dev cmake gfortran curl
       - name: Run build test
         env:
           CC: mpicc
@@ -33,7 +35,9 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
       - name: Install dependencies
-        run: sudo apt-get install -y mpich libmpich-dev libnetcdf-dev libnetcdff-dev netcdf-bin libyaml-0-2 libyaml-dev cmake gfortran curl
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y mpich libmpich-dev libnetcdf-dev libnetcdff-dev netcdf-bin libyaml-0-2 libyaml-dev cmake gfortran curl
       - name: Run build test
         env:
           CC: mpicc
